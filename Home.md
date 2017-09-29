@@ -1,0 +1,20 @@
+# Hacktoberfest Meetup - NITK Edition
+Welcome to the Hacktoberfest-2k17 wiki!
+This wiki is the official Wiki for Hacktoberfest 2k17 NITK Edition!
+
+## Issues to resolve
+### Documentation
+* [Hello World](https://github.com/salman-bhai/hello-world)
+* [Project Euler](https://github.com/salman-bhai/project-euler/issues)
+
+### Code
+Repos where code needs to be added or contributed to! 
+#### Easy
+* [Project Euler](https://github.com/salman-bhai/project-euler/issues) - Add more solutions to Project Euler Problems!
+
+
+#### Medium
+* [DS-Algo-Handbook](https://github.com/salman-bhai/DS-Algo-Handbook/issues)
+
+#### Hard 
+* [TicTacToe](https://github.com/salman-bhai/TicTacToe)
