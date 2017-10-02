@@ -11,6 +11,7 @@ This wiki is the official Wiki for Hacktoberfest 2k17 NITK Edition!
 Repos where code needs to be added or contributed to! 
 #### Easy
 * [Project Euler](https://github.com/salman-bhai/project-euler/issues) - Add more solutions to Project Euler Problems!
+* [Timetable Generator](https://github.com/utkarsh23/School-Timetable-Generator/issues) - Modularize python code.
 
 
 #### Medium
